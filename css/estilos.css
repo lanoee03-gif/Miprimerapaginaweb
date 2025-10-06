@@ -1,0 +1,410 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f0f0f0;
+      color: #333;
+      line-height: 1.5;}
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #4C93BD;
+    color: aliceblue;
+}
+/* Estilo para títulos de secciones */
+section h2 {
+  color: #007bff;
+  margin-top: 0;
+}
+section{
+  margin: 20px;
+  padding:20px;
+  text-align: center;
+}
+
+.nav-links {
+    list-style: none;
+    display:  flex;
+    gap: 30px;
+
+}
+.nav-links a.active {
+  aria-currents= page;
+  color: red;
+}
+.nav-links a.active,
+.nav-links a[aria-current="page"] {  /* Selector para class y aria-current */
+  color: #ff0000 !important;  /* Rojo forzado (¡importante sobrescribe hover/base) */
+  font-weight: bolder;  /* Más negrita para resaltar */
+  border-bottom: 3px solid #ff0000;  /* CSS3: Línea roja debajo para énfasis */
+}
+
+.nav-links a {
+    color: aliceblue;
+    text-decoration: none;
+
+}
+.nav-links a:hover {
+    color: #218185;
+    
+    
+}
+
+.hero {
+    height: 600px;
+    min-width: 30px;
+    display: flex;
+    color: black;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    background: url(../images/nubeprotect.webp) top/cover no-repeat;
+
+}
+.hero h2 {
+   margin: botton  20px;
+}
+
+/*Clase secciones con contenido*/
+.contenido {
+    width: 60%;
+    margin: 50px auto;
+    max-width: 800px;
+}
+/*footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: last baseline;
+    padding: 20px 40px;
+    background-color: #4C93BD;
+    color: aliceblue;
+    flex-direction: row;
+    list-style-type: none;
+    gap: 20px;
+}*/
+.footer {
+  background-color: #4C93BD;
+  padding: 80px;
+
+}
+.footer-row {
+  display: flex;
+  flex-wrap: wrap;
+} 
+.footer-links {
+  width: 25%;
+  padding: 0 15px;
+}
+.footer-links h4 {
+  font-size: 20px;
+  color: #f4f4f4;
+  margin-bottom: 25px;
+  font-weight: 500;
+  border-bottom: 2px solid #218185;
+  display: inline-block;
+  padding-bottom: 10px;
+
+}
+
+.address-section {
+  flex-wrap: wrap;
+  
+}
+
+
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .social-section, .address-section, .legal-section {
+    margin-bottom: 20px;
+  }
+  }
+/* Responsive: Mantener horizontal con wrap, sin columna estricta */
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: row-reverse;  /* Mantiene row-reverse en móviles */
+    flex-wrap: wrap;              /* Nuevo: Envuelve si no cabe, pero horizontal */
+    justify-content: space-between;
+    gap: 10px;
+    padding: 0 10px;
+  }
+}
+
+
+/*Presupuesto:formulario*/
+
+.container{
+  width: 80%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 5% 0;
+  border: 1px solid black;
+  
+}
+
+/* estilos para los elementos del container*/
+.container *{
+  box-sizing: border-box;
+}
+
+/*Estilo de las listas*/
+
+.flex-outer{
+  list-style-type: none;
+  padding: 0;
+  max-width: 800px;
+  margin: 0 auto;
+  
+}
+
+.flex-outer li{
+  display: flex;
+  flex-wrap: wrap;/*mantener en una sola linea en caso de que la pantalla se haga muy pequeña*/
+  align-items: center;
+}
+.flex-outer > li{
+  margin-bottom: 20px;
+
+}
+.flex-outer li label, .flex-outer li p{
+  padding: 8px;
+  font-weight: 300;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  
+}
+.flex-outer >li >label, .flex-outer li p{
+  flex: 1 0 120px;
+  max-width: 220px;
+}
+.flex-outer >li >label + *{
+  flex: 1 0 220px;
+}
+
+/*Pagina contacto:mapa*/
+.maps {
+  display: block;
+  margin: 20px;
+  padding: 10px;
+
+}
+
+.inf_empresa {
+  display: block;
+  direction: rtl;
+
+}
+
+.contact-info p {
+  font-size: 1rem;
+  line-height: 1.6;
+  border: 1px;
+}
+.contact-info i {
+  width: 20px;
+}
+.maps-derecha {
+  align-content: center;
+}
+
+ /* Reset básico y estilos generales */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f4f4f4;
+}
+
+/* Sección principal */
+.contacto-section {
+  padding: 50px 0;
+  background-color: #f8f9fa;  /* Fondo claro */
+}
+
+.contenedor {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+
+
+/* Layout horizontal: Izquierda y Derecha con Flexbox */
+.layout-horizontal {
+  display: flex;
+  gap: 30px;  /* Espacio entre izquierda y derecha */
+  align-items: stretch;  /* Igual altura */
+}
+
+.info-empresa, .mapa-section {
+  flex: 1;  /* Cada uno ocupa 50% del espacio */
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);  /* Sombra sutil */
+}
+
+.info-empresa h2, .mapa-section h2 {
+  color: #349C72;
+  margin-bottom: 20px;
+  font-size: 1.8em;
+}
+
+.detalles-contacto p {
+  margin-bottom: 15px;
+  font-size: 1.1em;
+}
+
+.detalles-contacto strong {
+  color: #349C72;
+}
+
+/* Estilos para el mapa */
+.imagen-mapa {
+  width: 100%;
+  height: 300px;  /* Altura fija, ajusta si necesitas */
+  object-fit: cover;  /* Cubre sin distorsión */
+  border-radius: 5px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.descripcion-mapa {
+  text-align: center;
+  color: #666;
+  font-size: 0.9em;
+  font-style: italic;
+}
+
+/* Responsive: Apila en pantallas pequeñas (móviles) */
+@media (max-width: 768px) {
+  .layout-horizontal {
+    flex-direction: column;  /* Cambia a vertical */
+    gap: 20px;
+  }
+
+  .info-empresa, .mapa-section {
+    padding: 20px;  /* Menos padding en móviles */
+  }
+
+  .header-titulo h1 {
+    font-size: 2em;
+  }
+
+  .contacto-section {
+    padding: 30px 0;  /* Menos padding general */
+  }
+}
+
+/* Reset básico y estilos generales */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1,6;
+  color: #333;
+  background-color: #f4f4f4;
+  
+}
+/* Seccion  principal */
+.productos.section {
+  padding: 50px 0;
+  background-color: #f8f9fa;/*Fondo gris muy claro para la seccion*/
+
+}
+.contenedor {
+  margin: 0 auto;
+  padding: 0 20px;
+}
+/*Titulo centrado*/
+.header-titulo {
+  margin-bottom: 15px ;
+
+}
+.header-titulo h2 {
+  color: white;
+  font-size: 2.5;
+  margin-bottom: 10px;
+  
+
+}
+.header-titulo p {
+  font-size: 1.2em;
+  color: white;
+  max-width: 600px;
+  margin: 0 auto;
+
+}
+/* Cuadricula de galeria con CSS Grid*/
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);/* CAMBIO: Fijo 3 columnas (1fr cada una) para 2 filas exactas con 6 ítems */
+  gap: 30px;
+  justify-items:center; 
+}
+/* Estilos para cada item de producto */
+.item-producto {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: ease;
+  width: 100%;max-width: 350px;
+  
+}
+.item-producto:hover {
+  transform: translateY(-5px);
+  box-shadow: 0.15;
+}
+/*Imganen en cada item*/
+.imagen-producto {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+/* Figcaption: Titulo y Descripcióñn */
+.item-producto figcaption {
+  padding: 20px;
+}
+.item-producto h3 {
+  color: #007bff;
+  font-size: 1.4em;
+  margin-bottom: 10px;
+
+}
+.item-producto p {
+  color: #666;
+  font-size: 1em;
+  line-height: 1.5;
+}
+/* Responsive: Ajustes para pantallas mas pequeñas */
+@media (max-width: 768) {
+  minmax(250px, 1fr)
+  gap: 20px;
+  .item-producto{ max-width: 480px;}
+
+}
+@media(max-width: 480px) {
+  gap: 15px;
+  padding: 0 10px;
+}
