@@ -24,7 +24,7 @@
         <form id="myForm" name="myForm" action="#" method="get" target="_self">
             <ul class="flex-outer">
                 <li>
-                    <label for="surname">Nombre</label>
+                    <label for="first-Name">Nombre</label>
                     <input type="text" id="first-Name" name="first-Name" 
                     placeholder="Escriba su nombre" pattern="[A-Z a-z]{3,15}"
                     title="Letras entre 3 y 15 caracteres" required>
@@ -37,7 +37,7 @@
                     title="Corre electronico" required>  
                 </li>
                 <li>
-                    <label for="telephone">Telefono</label>
+                    <label for="telefono">Telefono</label>
                     <input type="tel" id="telefono" name="telephone" 
                     placeholder="Escriba su telefono" pattern="[0-9]{9}"
                     title="Su telefono movil" required>  
@@ -45,16 +45,17 @@
                 </li>
 
                 <li>
-                    <label for="telephone"> Más información</label>
+                    <label for="mensaje"> Más información</label>
                     <textarea rows="6" id="mensaje" placeholder="Escriba aqui su mensaje"></textarea>
                 </li>
-                <form action="#" method="post" novalidate>  <!-- novalidate opcional para estilos CSS -->
+        <!--<form action="#" method="post" novalidate></form>   novalidate opcional para estilos CSS --> 
                 <!-- Checkbox Simple (Obligatorio) -->
-                    <div class="grupo-checkbox">
-                    <input type="checkbox" id="terminos" name="terminos" value="aceptado" required>
-                    <label for="terminos">Acepto los términos y condiciones</label>
-                </div>
-
+                <li>
+                  <div class="grupo-checkbox">
+                      <input type="checkbox" id="terminos" name="terminos" value="aceptado" required>
+                      <label for="terminos">Acepto los términos y condiciones</label>
+                  </div>
+                </li>
 
                 <li class="liButtons">
                     <button type="reset">Borrar</button>
